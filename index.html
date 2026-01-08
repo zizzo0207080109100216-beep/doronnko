@@ -1,0 +1,22 @@
+<div id="game">
+  <h1>これはAED？ AEDじゃない？</h1>
+
+  <div id="stage">
+    <div id="mat">🟩</div>
+    <div id="mud">🟫</div>
+    <div id="runner">🏃</div>
+  </div>
+
+  <p id="question"></p>
+
+  <div class="buttons">
+    <button onclick="answer(true)">AED</button>
+    <button onclick="answer(false)">AEDじゃない</button>
+  </div>
+
+  <p id="result"></p>
+  <p id="explanation"></p>
+
+  <button id="next" onclick="nextQuestion()">次へ</button>
+  <button id="retry" onclick="restart()">もう一度やる</button>
+</div>
